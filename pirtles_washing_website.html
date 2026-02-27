@@ -1,0 +1,202 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="description" content="Pirtle’s Washing — Window Cleaning & Pressure Washing in DFW. Fast quotes, professional results." />
+<title>Pirtle’s Washing | Window Cleaning & Pressure Washing DFW</title>
+
+<style>
+:root{
+  --bg:#0b1220;
+  --bg2:#0f1b33;
+  --card:#121b2f;
+  --text:#e9eefc;
+  --muted:#b8c4e6;
+  --line:rgba(255,255,255,.10);
+  --accent:#7aa7ff;
+  --accent2:#7affcf;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;
+  color:var(--text);
+  background:linear-gradient(180deg,var(--bg),#070b14);
+}
+a{text-decoration:none;color:inherit}
+.container{width:min(1100px,92vw);margin:auto}
+
+header{
+  background:rgba(0,0,0,.5);
+  border-bottom:1px solid var(--line);
+  padding:15px 0;
+}
+.brand{font-weight:800;font-size:20px}
+
+.hero{
+  padding:60px 0;
+  text-align:center;
+}
+h1{font-size:42px;margin-bottom:10px}
+p.lead{color:var(--muted);font-size:18px}
+
+.btn{
+  display:inline-block;
+  padding:12px 18px;
+  border-radius:10px;
+  font-weight:700;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  color:#000;
+  margin:8px 5px;
+}
+
+.section{padding:60px 0}
+.section--alt{background:rgba(255,255,255,.03)}
+h2{text-align:center;margin-bottom:25px}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+.card{
+  background:rgba(255,255,255,.05);
+  border:1px solid var(--line);
+  padding:20px;
+  border-radius:14px;
+}
+
+.review{
+  background:rgba(255,255,255,.05);
+  padding:20px;
+  border-radius:14px;
+  border:1px solid var(--line);
+}
+
+.ba-container{
+  position:relative;
+  max-width:800px;
+  margin:30px auto;
+  overflow:hidden;
+  border-radius:16px;
+}
+.ba-container img{
+  width:100%;
+  display:block;
+}
+.ba-after{
+  position:absolute;
+  top:0;
+  left:0;
+  width:50%;
+  overflow:hidden;
+}
+.ba-range{
+  width:100%;
+  margin-top:10px;
+}
+
+footer{
+  padding:30px 0;
+  text-align:center;
+  border-top:1px solid var(--line);
+  background:rgba(0,0,0,.3);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <div class="brand">Pirtle’s Washing — DFW</div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Make Your DFW Home Look Brand New</h1>
+    <p class="lead">Professional Window Cleaning & Pressure Washing</p>
+    <a class="btn" href="tel:9453345920">Call 945-334-5920</a>
+    <a class="btn" href="mailto:elijahbpirtle@gmail.com">Get a Free Quote</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Window Cleaning</h3>
+        <p>Exterior & interior options with streak-free finish.</p>
+      </div>
+      <div class="card">
+        <h3>Pressure Washing</h3>
+        <p>Driveways, sidewalks, patios, siding & more.</p>
+      </div>
+      <div class="card">
+        <h3>Bundle & Save</h3>
+        <p>Combine services for the best curb appeal upgrade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <h2>Before & After</h2>
+
+    <div class="ba-container">
+      <img src="before1.jpg" alt="Before Cleaning">
+      <div class="ba-after" id="afterContainer">
+        <img src="after1.jpg" alt="After Cleaning">
+      </div>
+    </div>
+
+    <input type="range" min="0" max="100" value="50" class="ba-range" id="slider">
+    <p style="text-align:center;color:var(--muted)">Replace before1.jpg and after1.jpg with your real photos.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Customer Reviews</h2>
+    <div class="grid">
+      <div class="review">
+        <strong>★★★★★</strong>
+        <p>“Amazing job on our driveway. Looks brand new!”</p>
+      </div>
+      <div class="review">
+        <strong>★★★★★</strong>
+        <p>“Windows are crystal clear. Super professional.”</p>
+      </div>
+      <div class="review">
+        <strong>★★★★★</strong>
+        <p>“Highly recommend Pirtle’s Washing in DFW.”</p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:20px;">
+      <a class="btn" href="#">Leave a Google Review</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Pirtle’s Washing | 945-334-5920 | elijahbpirtle@gmail.com</p>
+  <p>Serving Dallas–Fort Worth</p>
+</footer>
+
+<script>
+const slider = document.getElementById("slider");
+const after = document.getElementById("afterContainer");
+
+slider.addEventListener("input", function(){
+  after.style.width = this.value + "%";
+});
+</script>
+
+</body>
+</html>
